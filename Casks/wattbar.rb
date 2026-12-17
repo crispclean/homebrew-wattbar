@@ -7,7 +7,7 @@ cask "wattbar" do
   desc "Solar, grid and battery power from devices on your network, in the menu bar"
   homepage "https://github.com/crispclean/wattbar"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "WattBar.app"
   binary "#{appdir}/WattBar.app/Contents/Helpers/wattbar"
