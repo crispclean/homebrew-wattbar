@@ -1,6 +1,6 @@
 cask "wattbar" do
-  version "2.13.0"
-  sha256 "3fffea3f3ddc2be90d00593b9c025fc4919c28d98d1f4e7a71fefdce3a65be3f"
+  version "2.14.0"
+  sha256 "d5740b621410c4520a4b9edf58548ed5f3495c6850a0df7b00c3d9548c30e5f3"
 
   url "https://github.com/crispclean/wattbar/releases/download/v#{version}/WattBar-#{version}.zip"
   name "WattBar"
